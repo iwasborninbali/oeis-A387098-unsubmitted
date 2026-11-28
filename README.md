@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 28 Nov 2026).
 
-- [A387098](https://oeis.org/A387098), Minevich et al., arXiv:2411.02251: **candidate** (2026-11-13: repository built (core c6)). Certificate: complete.
+- [A387098](https://oeis.org/A387098), Minevich et al., arXiv:2411.02251: **verified** (2026-11-28: certificate complete: Theorem 3 of arXiv:2411.02251 read by the guide; the reference is missing from the entry). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
