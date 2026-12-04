@@ -1,7 +1,7 @@
 # OEIS A387098: reference for the zero region (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted** (lab registry, 4 Dec 2026).
 
 - [A387098](https://oeis.org/A387098), Minevich et al., arXiv:2411.02251: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): known-missing (Minevich et al., arXiv:2411.02251, Theorem 3); Left to Solve: a Lean proof accepted 29 Nov 2026). Certificate: complete.
 
